@@ -24,6 +24,8 @@ Informações principais:
 
 - [Página principal](https://lp.metodomaximus.com.br/): apresentação completa do método, para quem é, como funciona, equipe, resultados e modalidades
 - [Versão em texto da página](https://lp.metodomaximus.com.br/index.md): o mesmo conteúdo em texto limpo
+- [Método Maximus Online](https://lp.metodomaximus.com.br/online/): página só da modalidade online, com consultas por vídeo com Fitness Coach e nutricionista todo mês, médico também online, treino e dieta no app e plano adaptado para a academia que o aluno já frequenta
+- [Versão em texto da página online](https://lp.metodomaximus.com.br/online/index.md): o conteúdo da página online em texto limpo
 
 ## O que faz parte do método
 
